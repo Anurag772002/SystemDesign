@@ -1,0 +1,26 @@
+# Software Design Principles
+
+Solid Principle 
+
+S = Single Responsibility Principle (SRP)
+O = Open Close Principle (OCP)
+L = Liskov Substitution Principle (LSP) 
+I = Interface Segregation Principle (ISP)
+D = Dependency Inversion principle (DIP)
+
+Principle are Language Ignostic 
+
+Single Responsiblity Principle states that , there is only one and one reason to change the code 
+
+Monster Class 
+A class which takes too many Responsibility 
+It also Violates SRP 
+
+
+Open Close principle
+A class should be open for extension and close for modifications
+
+How to Improve ? We should try to think that if further alteration int the requirments can unnessary impact code of the class
+,It violates OCP
+
+It is a good Idea to depend  on abstraction rather than concreate class 
